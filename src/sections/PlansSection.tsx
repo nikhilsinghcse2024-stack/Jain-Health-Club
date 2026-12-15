@@ -18,7 +18,10 @@ const CYCLE_MONTHS: Record<BillingCycle, number> = {
   annual: 12,
 };
 
-function formatInr(amount: number): string {
+function formatInr(amount: number | string): string {
+  if (typeof amount === 'string') {
+    return `₹${amount}`;
+  }
   return `₹${amount.toLocaleString('en-IN')}`;
 }
 
@@ -69,7 +72,10 @@ export function PlansSection({ onSelectPlan }: PlansSectionProps) {
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-5 items-stretch">
         {siteConfig.plans.tiers.map((tier) => {
           const totalPrice = tier.pricing[cycle];
-          const perMonth = Math.round(totalPrice / CYCLE_MONTHS[cycle]);
+          const perMonth: number | string =
+            typeof totalPrice === 'number'
+              ? Math.round(totalPrice / CYCLE_MONTHS[cycle])
+              : totalPrice;
           const cycleMeta = siteConfig.plans.cycles.find(
             (c) => c.id === cycle
           );

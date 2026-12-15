@@ -78,10 +78,10 @@ export interface TimetableSession {
 export type BillingCycle = 'monthly' | 'quarterly' | 'halfYearly' | 'annual';
 
 export interface PlanPricing {
-  monthly: number;
-  quarterly: number;
-  halfYearly: number;
-  annual: number;
+  monthly: number | string;
+  quarterly: number | string;
+  halfYearly: number | string;
+  annual: number | string;
 }
 
 export interface MembershipPlan {

@@ -637,7 +637,7 @@ export const siteConfig = {
   },
 
   plans: {
-    sampleDisclaimer: 'Sample prices – edit in siteConfig.ts',
+    sampleDisclaimer: 'Placeholder prices (XXX) – edit in siteConfig.ts',
     cycles: [
       { id: 'monthly', label: 'Monthly', badge: 'Standard' },
       { id: 'quarterly', label: 'Quarterly', badge: 'Save 12%' },
@@ -650,10 +650,10 @@ export const siteConfig = {
         name: 'Essential Floor',
         tagline: 'Full gym access for independent daily training',
         pricing: {
-          monthly: 1800,
-          quarterly: 4800,
-          halfYearly: 8600,
-          annual: 15000,
+          monthly: 'XXX',
+          quarterly: 'XXX',
+          halfYearly: 'XXX',
+          annual: 'XXX',
         },
         features: [
           'Unlimited Mon–Sat access (6:00 AM – 10:40 PM)',
@@ -668,10 +668,10 @@ export const siteConfig = {
         tagline: 'Structured workout split + nutrition blueprint',
         popular: true,
         pricing: {
-          monthly: 2600,
-          quarterly: 6900,
-          halfYearly: 12400,
-          annual: 21600,
+          monthly: 'XXX',
+          quarterly: 'XXX',
+          halfYearly: 'XXX',
+          annual: 'XXX',
         },
         features: [
           'Everything in Essential Floor',
@@ -686,10 +686,10 @@ export const siteConfig = {
         name: 'Elite Coaching',
         tagline: 'Dedicated personal trainer + rapid transformation',
         pricing: {
-          monthly: 6500,
-          quarterly: 17500,
-          halfYearly: 31200,
-          annual: 54000,
+          monthly: 'XXX',
+          quarterly: 'XXX',
+          halfYearly: 'XXX',
+          annual: 'XXX',
         },
         features: [
           'Everything in Performance Plus',
