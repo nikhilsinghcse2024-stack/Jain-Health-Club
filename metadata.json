@@ -1,0 +1,8 @@
+{
+  "name": "Jain Health Club",
+  "description": "Premium strength, conditioning, and personal training gym in Kamla Nagar, Agra.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
